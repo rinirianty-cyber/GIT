@@ -1,4 +1,4 @@
-Ini isi README dari branch MAIN
+INI ISI DARI BRANCH MAIN
 
 
 
