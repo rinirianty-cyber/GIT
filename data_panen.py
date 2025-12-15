@@ -77,3 +77,4 @@ for lokasi, info in data_panen.items():
         print(f"{nama} dalam kondisi baik")
 
 print('BARU!!!')
+print('UPDATE LAGI GUYS!')
